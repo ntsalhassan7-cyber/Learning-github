@@ -1,5 +1,5 @@
 const songTitle = document.querySelector("#song-title");
-songTitle.textContent = "Love Yourz — J. Cole";
+songTitle.textContent = "No Role Modelz — J. Cole";
 
 function songExists(title) {
   return songTitle.textContent === title;
