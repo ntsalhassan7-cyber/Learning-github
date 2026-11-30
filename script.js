@@ -1,6 +1,10 @@
 const songTitle = document.querySelector("#song-title");
 songTitle.textContent = "Love Yourz — J. Cole";
 
+function songExists(title) {
+  return songTitle.textContent === title;
+}
+
 function createSong(){
     console.log(`${songTitle} and a new song was made`)
 }
